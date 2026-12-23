@@ -49,7 +49,7 @@ https://github.com/sarat03/umbrel-apps
 
 | App | Version | Port | Category | Source |
 |---|---|---|---|---|
-| **[LanLookout](https://github.com/sarat03/lanlookout)** (`sarat-lan-look-out`) | `0.1.8` | `8841` | Networking | [sarat03/lanlookout](https://github.com/sarat03/lanlookout) |
+| **[LanLookout](https://github.com/sarat03/lanlookout)** (`sarat-lan-look-out`) | `0.2.0` | `8841` | Networking | [sarat03/lanlookout](https://github.com/sarat03/lanlookout) |
 
 ---
 

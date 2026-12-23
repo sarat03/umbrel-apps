@@ -2,7 +2,7 @@ version: "3.7"
 
 services:
   web:
-    image: ghcr.io/sarat03/lanlookout:988b40d33f496635afd10c81d422a740f01a2661@sha256:432d678dec9262d7ce9a24ecf4645e611109b1545b40ae797d4f3d1247c0183e
+    image: ghcr.io/sarat03/lanlookout:d66561d5324477d62602416fde11cde6e31351b0@sha256:a970932545217ef4cd4d564aa5a1f90e5c09d9e9035a685e2fd4fa252f4e32a9
     network_mode: "host"              # arp-scan must see the LAN
     restart: on-failure
     stop_grace_period: 1m
